@@ -4,7 +4,7 @@
 |---|
 
 ## Front Matter
-Please see the [Front Matter](frontmatter/frontmatter.md) for further details addressing copyright, work item reference and so forth.
+Please see the [Front Matter](frontmatter.md) for further details addressing copyright, work item reference and so forth.
 
 ## Executive summary
 
@@ -30,18 +30,18 @@ all these bodies and activities, including relationships among them.
 
 ## Definition of terms, symbols and abbreviations
 
-Please see [here](Terms_and_abbreviations/terms.md)
+Please see [here](terms.md)
 
 # Organization of the ecosystem forums and activities
 
 The presentation of the global cyber security ecosystem as six groups of forums and activities that are fundamental collaborative mechanisms for matters relating to AI security and its evolution:
 
-1. forums that develop techniques, technical standards and operational practices (see [here](Organisation/StandardsFora.md));
-1. major IT developer forums affecting cyber security (see [here](Organisation/developer.md));
-1. activities for continuous information exchange (see [here](Organisation/informationexchange.md));
-1. centres of excellence (see [here](Organisation/centresofexcellence.md));
-1. reference libraries, continuing conferences (see [here](Organisation/librariesConferences.md)); and
-1. heritage sites and historical collections (see [here](Organisation/HeritageHistorical.md)).
+1. forums that develop techniques, technical standards and operational practices (see [here](StandardsFora.md));
+1. major IT developer forums affecting cyber security (see [here](developer.md));
+1. activities for continuous information exchange (see [here](informationexchange.md));
+1. centres of excellence (see [here](centresofexcellence.md));
+1. reference libraries, continuing conferences (see [here](librariesConferences.md)); and
+1. heritage sites and historical collections (see [here](HeritageHistorical.md)).
 
 In some cases, the same parent organization hosts multiple forums and
 activities that are attributed to different groups. In other cases, the
