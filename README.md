@@ -1,2 +1,3 @@
 # cadzow.github.io
-Pages for TR 104 029
+Pages for ETSI's TR 104 029
+Converted from .docx to .md
