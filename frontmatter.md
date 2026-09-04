@@ -10,7 +10,7 @@ Siret N° 348 623 562 00017 - APE 7112B
 Association à but non lucratif enregistrée à la
 Sous-préfecture de Grasse (06) N° w061004871
 
-##Important notice##
+## Important notice ##
 
 The present document can be downloaded from: <https://www.etsi.org/standards-search>. The present document may be made available in electronic versions and/or in print. The content of any electronic and/or print versions of the present document shall not be modified without the prior written authorization of ETSI. In case of any existing or perceived difference in contents between such versions and/or in print, the prevailing version of an ETSI deliverable is the one made publicly available in PDF format at <https://www.etsi.org/deliver>.
 
@@ -22,7 +22,7 @@ If you find errors in the present document, please send your comment to one of t
 If you find a security vulnerability in the present document, please report it through our  Coordinated Vulnerability Disclosure Program:
 <https://www.etsi.org/standards/coordinated-vulnerability-disclosure>
 
-##Notice of disclaimer & limitation of liability##
+## Notice of disclaimer & limitation of liability ##
 The information provided in the present deliverable is directed solely to professionals who have the appropriate degree of experience to understand and interpret its content in accordance with generally accepted engineering or 
 other professional standard and applicable regulations. 
 
@@ -33,7 +33,7 @@ In no event shall ETSI be held liable for loss of profits or any other incidenta
 
 Any software contained in this deliverable is provided "AS IS" with no warranties, express or implied, including but not limited to, the warranties of merchantability, fitness for a particular purpose and non-infringement of intellectual property rights and ETSI shall not be held liable in any event for any damages whatsoever (including, without limitation, damages for loss of profits, business interruption, loss of information, or any other pecuniary loss) arising out of or related to the use of or inability to use the software.
 
-##Copyright Notification##
+## Copyright Notification ##
 No part may be reproduced or utilized in any form or by any means, electronic or mechanical, including photocopying and microfilm except as authorized by written permission of ETSI.
 
 The content of the PDF version shall not be modified without the written authorization of ETSI.
