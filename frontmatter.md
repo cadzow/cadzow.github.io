@@ -34,12 +34,13 @@ In no event shall ETSI be held liable for loss of profits or any other incidenta
 Any software contained in this deliverable is provided "AS IS" with no warranties, express or implied, including but not limited to, the warranties of merchantability, fitness for a particular purpose and non-infringement of intellectual property rights and ETSI shall not be held liable in any event for any damages whatsoever (including, without limitation, damages for loss of profits, business interruption, loss of information, or any other pecuniary loss) arising out of or related to the use of or inability to use the software.
 
 ## Copyright Notification ##
-No part may be reproduced or utilized in any form or by any means, electronic or mechanical, including photocopying and microfilm except as authorized by written permission of ETSI.
+No part may be reproduced in any form or by any means except for the purpose of implementation of standards.
 
 The content of the PDF version shall not be modified without the written authorization of ETSI.
 
 The copyright and the foregoing restriction extend to reproduction in all media.
 
-© ETSI 2025.
+©ETSI 2026.
+
 All rights reserved.
 
